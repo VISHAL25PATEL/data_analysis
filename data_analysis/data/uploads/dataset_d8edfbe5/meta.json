@@ -1,0 +1,16 @@
+{
+  "dataset_id": "dataset_d8edfbe5",
+  "created_at": "2025-12-06T10:40:33.453249",
+  "versions": [
+    {
+      "version": 1,
+      "file": "C:\\Users\\DELL\\PycharmProjects\\data_analysis\\data\\uploads\\dataset_d8edfbe5\\v1_sample_200rows_dataset.csv",
+      "created_at": "2025-12-06T10:40:33.453302"
+    },
+    {
+      "version": 2,
+      "file": "C:\\Users\\DELL\\PycharmProjects\\data_analysis\\data\\uploads\\dataset_d8edfbe5\\v2_strategy_drop_rows.csv",
+      "created_at": "2025-12-06T10:45:20.264203"
+    }
+  ]
+}
